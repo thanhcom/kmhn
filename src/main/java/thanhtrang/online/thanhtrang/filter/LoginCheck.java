@@ -108,6 +108,7 @@ public class LoginCheck implements Filter {
             if(session.getAttribute("account")==null)
             {
                 res.sendRedirect("login");
+                return;
             }
             log(req.getContextPath());
             log(req.getServletPath());

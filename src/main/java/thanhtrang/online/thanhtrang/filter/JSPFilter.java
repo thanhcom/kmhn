@@ -111,6 +111,7 @@ public class JSPFilter implements Filter {
         if(url.endsWith(".jsp"))
         {
             res.sendRedirect("home");
+            return;
         }
             
         Throwable problem = null;
